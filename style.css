@@ -1,0 +1,74 @@
+@font-face {
+    font-family: 'TT Lakes-Regular';
+    src: url(Font/TTLakes-Regular.woff);
+    font-style: normal;
+}
+
+@font-face {
+    font-family:'TT Lakes-Bold';
+    src: url(/Font/TTLakes-Bold.woff);
+}
+
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'TT Lakes-Regular';
+    font-size: 16px;
+    color:#1B1C21;
+    width: 320px;
+    position: absolute;
+    top: 0%;
+    padding-left: 24px;
+}
+
+.navigation{
+    display:flex;
+    padding-top: 23px;
+    padding-bottom: 46.46px;
+}
+
+.navigation__icon{
+    width: 40px;
+    height: 40px;
+}
+
+.navigation__icon--main{
+    width: 96.55px;
+    height: 50.81px;
+}
+.menu{
+    display: flex;
+    flex-direction: column;
+    align-content: space-evenly;
+}
+
+.menu__item{
+    padding-bottom: 32px;
+
+}
+
+.contact{
+    padding-top:268px;
+    display: flex;
+}
+
+.contact__item{
+    padding-left:16px;
+}
+
+.email{
+    padding-top: 16px;
+}
+
+.phone{
+    padding-top: 16px;
+    font-family:'TT Lakes-Bold';
+    font-size: 24px;
+}
+
+.language{
+    padding-top: 40px;
+}
