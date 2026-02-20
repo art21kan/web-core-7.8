@@ -9,36 +9,44 @@
     src: url(/Font/TTLakes-Bold.woff);
 }
 
-*{
+* {
     margin: 0;
     box-sizing: border-box;
 }
 
-body{
+aside{
     font-family: 'TT Lakes-Regular';
     font-size: 16px;
     color:#1B1C21;
+    font-weight: 500;
     width: 320px;
+    
     position: absolute;
     top: 0%;
     padding-left: 24px;
+    box-shadow:#0E185033 1px 0px 50px;
 }
 
-.navigation{
+.sidebar{
     display:flex;
-    padding-top: 23px;
-    padding-bottom: 46.46px;
+    margin-top: 23px;
+    margin-bottom: 46.46px;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.navigation__icon{
+.sidebar__icon{
     width: 40px;
     height: 40px;
+    margin-right:24px;
 }
 
-.navigation__icon--main{
+.sidebar__icon--main{
     width: 96.55px;
     height: 50.81px;
+    margin-right: 78.73px;
 }
+
 .menu{
     display: flex;
     flex-direction: column;
@@ -46,29 +54,49 @@ body{
 }
 
 .menu__item{
-    padding-bottom: 32px;
+    margin-bottom: 32px;
+    transition: opacity 1s transform ease;
+    transition: color 1s transform ease;
+}
 
+.menu__item:hover{
+    opacity: 1s;
+    color: #7E7E82;
+    transform: translate(10px);
+}
+
+.menu__item--active::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 11%;
+  height:3%;
+  width: 4px;
+  background-color: #41F6D7;
+  border-radius: 2px;
 }
 
 .contact{
-    padding-top:268px;
+    gap: 16px;
+    margin-top:268px;
     display: flex;
 }
 
-.contact__item{
-    padding-left:16px;
+.contact__item:hover{
+    transform: scale(1.2);
 }
 
 .email{
-    padding-top: 16px;
+    margin-top: 16px;
 }
 
 .phone{
-    padding-top: 16px;
+    margin-top: 16px;
     font-family:'TT Lakes-Bold';
     font-size: 24px;
 }
 
 .language{
-    padding-top: 40px;
+    margin-top: 40px;
+    margin-bottom: 32px;
 }
