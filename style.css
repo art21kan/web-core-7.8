@@ -15,16 +15,20 @@
 }
 
 aside{
+    display: flex;
+    flex-direction: column;
     font-family: 'TT Lakes-Regular';
     font-size: 16px;
     color:#1B1C21;
     font-weight: 500;
     width: 320px;
-    
-    position: absolute;
+    position: fixed;
     top: 0%;
     padding-left: 24px;
-    box-shadow:#0E185033 1px 0px 50px;
+    height: 100%;
+    box-shadow:16px 0px 52px 0px #0E185033, -2px 0px 4px 0px #454F7E05;
+    overflow-y:auto;
+    overflow-x: hidden;
 }
 
 .sidebar{
@@ -68,12 +72,15 @@ aside{
 .menu__item--active::before {
   content: "";
   position: absolute;
-  left: 0;
-  top: 11%;
-  height:3%;
+  left: 0%;
+  height:32px;
   width: 4px;
   background-color: #41F6D7;
   border-radius: 2px;
+}
+
+.menu__item--active:hover::before{
+    display: none;
 }
 
 .contact{
